@@ -212,7 +212,7 @@ jobs:
           path: artifacts
 
       - name: Configure RubyGems credentials
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       # The gem the Build job produced, not a rebuild, so what the GitHub
       # release above carries and what RubyGems serves are the same file rather
