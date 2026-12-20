@@ -161,7 +161,7 @@ jobs:
       # died in between; every asset name here is deterministic, so each upload
       # replaces its predecessor and nothing from the previous cut survives.
       - name: Publish release
-        uses: softprops/action-gh-release@v3.0.5
+        uses: softprops/action-gh-release@v3.1.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -201,7 +201,7 @@ jobs:
       # No bundler-cache: pushing a built gem needs the `gem` command and
       # nothing out of the Gemfile.
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: .ruby-version
 
