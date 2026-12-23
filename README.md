@@ -90,7 +90,7 @@ bundle exec rake sorbet
 bundle exec rake build
 ```
 
-The full gate runs RuboCop, Sorbet, Markdown lint, the unit suite and gem
+The full gate runs RuboCop, Sorbet, Prettier, Markdown lint, the unit suite and gem
 packaging. `bundle exec rake build` writes the gem under `pkg/`. Native Rake tasks run on the host.
 
 ### Publishing
