@@ -15,8 +15,8 @@ AllCops:
   # Every suggestion it makes is already a decision taken here.
   SuggestExtensions: false
   Exclude:
-    - 'pkg/**/*'
-    - 'vendor/**/*'
+    - "pkg/**/*"
+    - "vendor/**/*"
 
 Style/Documentation:
   Enabled: false
@@ -30,7 +30,7 @@ Sorbet/EmptyLineAfterSig:
 Metrics/MethodLength:
   Max: 25
   Exclude:
-    - 'test/**/*.rb'
+    - "test/**/*.rb"
 
 Metrics/AbcSize:
   Max: 20
@@ -47,4 +47,4 @@ Gemspec/DevelopmentDependencies:
 # Overrides for tests
 Metrics/BlockLength:
   Exclude:
-    - 'test/**/*.rb'
+    - "test/**/*.rb"

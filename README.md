@@ -11,7 +11,7 @@ Read Markdown files and output a table of contents.
 
 Requirements:
 
-* [Ruby](https://www.ruby-lang.org/en/) (see [.ruby-version](./.ruby-version))
+- [Ruby](https://www.ruby-lang.org/en/) (see [.ruby-version](./.ruby-version))
 
 ```bash
 gem install mdtoc
@@ -30,24 +30,24 @@ Usage: mdtoc [options] files or directories...
 
 1. Add a `<!-- mdtoc -->` tag to a Markdown file.
 
-    ```bash
-    echo '<!-- mdtoc -->' >> README.md
-    ```
+   ```bash
+   echo '<!-- mdtoc -->' >> README.md
+   ```
 
 2. Run `mdtoc` and specify input files or directories (eg. the "test/samples" directory) and an output file (eg. "README.md").
 
-    ```bash
-    mdtoc -aco README.md test/samples
-    ```
+   ```bash
+   mdtoc -aco README.md test/samples
+   ```
 
 ## Example Rakefile
 
 Create a `Rakefile` with the contents below, then run
 [`rake`](https://github.com/ruby/rake) to:
 
-* Run `mdtoc` to update the generated table of contents in the ./README.md file
-* `git add` any `*.md` files
-* Git commit, pull, and push any changes
+- Run `mdtoc` to update the generated table of contents in the ./README.md file
+- `git add` any `*.md` files
+- Git commit, pull, and push any changes
 
 ```ruby
 task default: %w[mdtoc]
